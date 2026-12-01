@@ -15,4 +15,4 @@ In QA, I enjoy automating routine tasks (Python, Selenium, pytest) and finding b
 * Email: mortyyy13@gmail.com
 * Telegram: [@aksolotliilagushkimili](https://t.me/aksolotliilagushkimili)
 
-* <img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/f05f67f3-b906-43b6-9d39-78213939ae38" />
+
