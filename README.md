@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Nastya! 
 
-<!--
-**mortiest-morty/mortiest-morty** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a junior engineer looking for an internship in two areas: **QA Automation** and **Backend Development**.
 
-Here are some ideas to get you started:
+In QA, I enjoy automating routine tasks (Python, Selenium, pytest) and finding bugs before users do. In Backend, I am interested in working with data, SQL, and building server-side logic.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### My Stack:
+* **Programming Languages:** Python, Java, C++
+* **Test Automation & API:** pytest, Selenium WebDriver, requests, REST API
+* **Backend & Data:** SQL (basic queries)
+* **Tools & CI/CD:** GitHub Actions, Git
+* **Test Design:** test cases, checklists, bug reports, requirements analysis
+
+### Contacts:
+* Email: mortyyy13@gmail.com
+* Telegram: [@aksolotliilagushkimili](https://t.me/aksolotliilagushkimili)
+
+* <img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/f05f67f3-b906-43b6-9d39-78213939ae38" />
