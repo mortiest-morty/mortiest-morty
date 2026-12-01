@@ -19,5 +19,3 @@ In QA, I enjoy automating routine tasks (Python, Selenium, pytest) and finding b
 * Email: mortyyy13@gmail.com
 * Telegram: [@aksolotliilagushkimili](https://t.me/aksolotliilagushkimili)
 
-/||\
-(o.o)
