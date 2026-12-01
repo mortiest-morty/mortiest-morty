@@ -1,4 +1,4 @@
-# Hi, I'm Nastya! 
+# Hi, I'm Nastya ~
 
 I am a junior engineer looking for an internship in two areas: **QA Automation** and **Backend Development**.
 
@@ -11,8 +11,13 @@ In QA, I enjoy automating routine tasks (Python, Selenium, pytest) and finding b
 * **Tools & CI/CD:** GitHub Actions, Git
 * **Test Design:** test cases, checklists, bug reports, requirements analysis
 
+### My Projects:
+* ^-^ [qa-task](https://github.com/mortiest-morty/qa-task) - E2E UI and API test automation (Python, Selenium, pytest, CI via GitHub Actions).
+* ^-^ [QA-artifacts](https://github.com/mortiest-morty/QA-artifacts) - Portfolio: requirements analysis, test design (smoke, critical path), and bug reports.
+
 ### Contacts:
 * Email: mortyyy13@gmail.com
 * Telegram: [@aksolotliilagushkimili](https://t.me/aksolotliilagushkimili)
 
-
+/||\
+(o.o)
