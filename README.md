@@ -14,6 +14,7 @@ In QA, I enjoy automating routine tasks (Python, Selenium, pytest) and finding b
 ### My Projects:
 * ^-^ [qa-task](https://github.com/mortiest-morty/qa-task) - E2E UI and API test automation (Python, Selenium, pytest, CI via GitHub Actions).
 * ^-^ [QA-artifacts](https://github.com/mortiest-morty/QA-artifacts) - Portfolio: requirements analysis, test design (smoke, critical path), and bug reports.
+* ^-^ [avito-kitchen](https://github.com/mortiest-morty/avito-kitchen) - Backend API for food delivery (Python, FastAPI, PostgreSQL, Docker, microservices). Includes CJM, C4 architecture, and OpenAPI specs.
 
 ### Contacts:
 * Email: mortyyy13@gmail.com
